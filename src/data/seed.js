@@ -23,7 +23,7 @@ export const days = ["Mon", "Tue", "Wed", "Thu", "Fri"];
 
 export const users = [
   {
-    id: "39306", password: "1234", role: "student", name: "SUREKA M",
+    id: "39306", password: "1234", role: "student", name: "KELVIN B",
     course: "B.Sc. AIML", batch: "2024", gender: "Female", bloodGroup: "O+",
     mobile: "9000000001", parentMobile: "9000000002",
     father: "Father Name", fatherOccupation: "Clerk", mother: "Mother Name",
